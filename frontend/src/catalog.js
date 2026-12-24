@@ -12,6 +12,4 @@ const artworks = [
 {id:"selfie",title:"Self-Portrait",category:"Glass",material:"Blue glass",alt:"Hand-engraved self-portrait on blue glass wearing a protective respirator"},
 {id:"bone",title:"From Bone to Buck",category:"Pyrography",material:"Hand-burned natural bone",alt:"Hand-burned deer portrait on natural bone"}
 ];
-const products = [];
-// Example schema: {id:"fronds",title:"Fern Fronds",price:35,photo:"assets/fronds.webp",paymentUrl:"https://buy.stripe.com/YOUR_REAL_LINK",sold:false}
-export {artworks, products};
+export {artworks};
