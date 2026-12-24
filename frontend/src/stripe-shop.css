@@ -1,0 +1,17 @@
+.stripe-shop-heading{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.stripe-refresh{background:transparent;color:#f3c1ff;border:1px solid #8d46ba;border-radius:999px;padding:.55rem 1rem;font:inherit;cursor:pointer}
+.stripe-refresh:hover,.stripe-refresh:focus-visible{border-color:#ff6ec4;color:#fff;box-shadow:0 0 12px #e94ac866}
+.stripe-refresh:disabled{opacity:.5;cursor:wait}
+.stripe-shop-message{padding:2rem 0;max-width:38rem}
+.stripe-test-banner{border:1px solid #c78ef7;background:#3c1556;color:#f2d4ff;padding:.9rem 1rem;margin:0 0 1.5rem;border-radius:.6rem}
+.stripe-collection{margin-top:2.5rem}
+.stripe-collection>h2,.sold-collection>h2{margin-bottom:1rem}
+.stripe-placeholder{min-height:230px;aspect-ratio:1;display:grid;place-content:center;text-align:center;background:radial-gradient(ellipse at center,#351239,#130d17);color:#f6acff;font-weight:800;letter-spacing:.15em;text-shadow:0 0 12px #b83df7}
+.stripe-placeholder span{color:#ff65bc;display:inline}
+.stripe-card .product-details{display:flex;flex-direction:column;align-items:flex-start;gap:.6rem;flex:1}
+.stripe-card .product-details h2,.stripe-card .product-details p{margin:0}
+.stripe-card .stripe-description{white-space:pre-line;overflow-wrap:anywhere}
+.stripe-card .stripe-price{font-size:1.2rem;font-weight:700;color:#f6deff}
+.stripe-card .stripe-buy{margin-top:auto}
+.stripe-card .stripe-unavailable{color:#d2cbd5;border-color:#716676;background:#2b252d}
+.stripe-note{color:#b7a8bf;font-size:.85rem}
