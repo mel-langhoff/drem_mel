@@ -1,0 +1,70 @@
+.about-page .workshop-photos {
+  margin: clamp(46px, 7vw, 100px) 0 32px;
+  padding: clamp(18px, 4vw, 50px);
+  border: 1px solid #a453b0;
+  border-radius: 10px;
+  background: radial-gradient(ellipse at 90% 5%, #491749 0%, #170c20 48%, #100912 100%);
+  box-shadow: 0 0 30px #b741ff22;
+}
+.workshop-photos .workshop-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(15px, 4vw, 40px);
+  align-items: end;
+  margin-bottom: 26px;
+}
+.workshop-photos #workshop-title {
+  margin: 0;
+  color: #ff93d1;
+  font: 700 italic clamp(2.4rem, 5vw, 4.6rem)/.98 var(--display, Georgia, serif);
+  letter-spacing: -.03em;
+  text-shadow: 0 0 18px #ff169d45;
+}
+.workshop-photos p {
+  margin: 0;
+  color: #eed9f0;
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  line-height: 1.65;
+}
+.workshop-photos .workshop-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(14px, 2vw, 28px);
+}
+.workshop-photos figure {
+  background: #201326;
+  margin: 0;
+  padding: 7px;
+  border: 1px solid #e26fb5;
+  min-width: 0;
+  border-radius: 6px;
+  box-shadow: 0 0 18px #ff169d22;
+}
+.workshop-photos figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 3px;
+}
+.workshop-photos figcaption {
+  color: #e5cbe6;
+  text-align: left;
+  font-size: .9rem;
+  line-height: 1.4;
+  padding: 9px 5px 4px;
+}
+.workshop-photos .workshop-tagline {
+  margin-top: 24px;
+  color: #ffc0e6;
+  font-weight: 700;
+  border-left: 3px solid #ff169d;
+  padding-left: 13px;
+}
+@media (max-width: 760px) {
+  .workshop-photos .workshop-header,
+  .workshop-photos .workshop-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

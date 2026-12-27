@@ -1,0 +1,24 @@
+.commissions-page{max-width:1420px}
+.commission-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:44px}
+.commission-intro h1{margin-bottom:14px}
+.commission-intro p{color:#cbbdd0;font-size:1.12rem;margin:0;line-height:1.5}
+.commission-request{display:inline-flex;align-items:center;justify-content:center;gap:14px;align-self:flex-end;background:#241229;border:1px solid #d46ab6;color:#ffb1df;text-decoration:none;padding:14px 20px;white-space:nowrap;box-shadow:0 0 22px #ed3caf22;transition:border-color .18s,box-shadow .18s,background .18s}
+.commission-request:hover,.commission-request:focus-visible{background:#3e193f;border-color:#ff9bd8;box-shadow:0 0 24px #ee3ba54d;outline:none}
+.commission-examples{display:grid;gap:42px}
+.commission-pair{padding:clamp(20px,3vw,36px);border:1px solid #49304e;background:radial-gradient(ellipse at 75% 0%,#38164152,transparent 72%),#0d0a0f;box-shadow:0 0 29px #b742d00e;min-width:0}
+.commission-pair-heading{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:21px;flex-wrap:wrap}
+.commission-pair-heading h2{font-family:var(--serif,Georgia,serif);font-weight:400;font-size:clamp(1.7rem,3vw,2.6rem);color:#f8e9fa;margin:0}
+.commission-pair-heading p{color:#c6b7cf;font-size:.9rem;margin:0}
+.commission-comparison{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(12px,2.6vw,34px);align-items:stretch}
+.commission-comparison figure{margin:0;display:flex;flex-direction:column;min-width:0}
+.commission-comparison figcaption{color:#c9b9ce;font-size:.8rem;font-weight:600;letter-spacing:.075em;text-transform:uppercase;margin:0 0 10px}
+.commission-finished figcaption{color:#ff93d1}
+.commission-comparison figure a{display:flex;align-items:center;justify-content:center;min-width:0;background:#09080b;border:1px solid #392a40;overflow:hidden;padding:clamp(6px,1vw,12px);transition:border-color .2s,box-shadow .2s}
+.commission-finished a{border-color:#9b508c;box-shadow:0 0 24px #a72b9a20}
+.commission-comparison figure a:hover,.commission-comparison figure a:focus-visible{border-color:#ee8cd4;outline:none;box-shadow:0 0 23px #a82b9b44}
+.commission-comparison img{display:block;width:100%;height:100%;object-fit:contain}
+.commission-portrait .commission-comparison figure a{height:clamp(250px,42vw,570px)}
+.commission-landscape .commission-comparison figure a{height:clamp(190px,29vw,415px)}
+@media(max-width:720px){.commission-intro{align-items:flex-start;flex-direction:column;margin-bottom:28px}.commission-request{align-self:flex-start}.commission-examples{gap:26px}.commission-pair{padding:16px}.commission-comparison{gap:12px}.commission-comparison figcaption{font-size:.7rem;letter-spacing:.03em}.commission-portrait .commission-comparison figure a{height:clamp(180px,52vw,360px)}.commission-landscape .commission-comparison figure a{height:clamp(120px,33vw,240px)}}
+@media(max-width:380px){.commission-comparison{grid-template-columns:1fr}.commission-portrait .commission-comparison figure a{height:350px}.commission-landscape .commission-comparison figure a{height:225px}}
+@media(prefers-reduced-motion:reduce){.commission-request,.commission-comparison figure a{transition:none}}

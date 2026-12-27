@@ -1,0 +1,38 @@
+/* Scoped to the new contact page; the artwork and Stripe pages are unchanged. */
+.contact-page{max-width:1500px;color:#f5eef8}
+.contact-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,7vw,112px);align-items:start}
+.contact-intro{min-width:0}
+.contact-page h1{margin:0 0 18px}
+.contact-lead{font-size:clamp(1rem,1.5vw,1.22rem);color:#cdbed3;max-width:30ch;line-height:1.65;margin:0 0 34px}
+.contact-art{margin:0;padding:12px;background:linear-gradient(140deg,#33243d,#110e16 49%,#2b1227);border:1px solid #4b2b50;box-shadow:0 16px 45px #0009,0 0 44px #641d6a26}
+.contact-art img{display:block;width:100%;aspect-ratio:4/5;max-height:570px;object-fit:contain;background:#09080b}
+.contact-art figcaption{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:13px 1px 2px;color:#c1b3c8;font-size:.8rem;line-height:1.4}
+.contact-art figcaption a{color:#ff8fcd;text-decoration:none}
+.contact-art figcaption a:hover{text-decoration:underline}
+.contact-art-caption{display:flex;align-items:center;gap:10px;margin-top:22px;color:#cbbbd0;font-size:.9rem}
+.contact-location-dot{display:inline-block;width:8px;height:8px;flex:none;border-radius:50%;background:#ff77c4;box-shadow:0 0 10px #ff1493}
+.contact-panel{position:relative;min-width:0;padding:clamp(22px,3.1vw,48px);border:1px solid #4d2a58;border-radius:2px;background:radial-gradient(ellipse at 100% 0,#36194344,transparent 62%),linear-gradient(160deg,#19111e,#0e0a11 80%);box-shadow:0 0 42px #aa40d415,inset 0 0 30px #0004}
+.contact-panel::before{content:"";position:absolute;height:2px;top:-1px;left:5%;right:5%;background:linear-gradient(90deg,transparent,#b45dff,#ff4aab,transparent);box-shadow:0 0 12px #cf32e2aa;pointer-events:none}
+.contact-panel h2{font-family:var(--serif,Georgia,serif);font-size:clamp(1.7rem,3vw,2.5rem);font-weight:400;margin:0 0 28px;color:#f7e6fa}
+.contact-form fieldset{border:0;padding:0;margin:0;min-width:0;display:grid;gap:20px}
+.contact-form fieldset:disabled{opacity:.78}
+.contact-form label{display:flex;flex-direction:column;gap:9px;font-size:.88rem;color:#e0cfe4;font-weight:500;min-width:0}
+.contact-form .contact-label{display:inline;color:inherit}.contact-form .contact-label b{font-weight:400;color:#ff81c8}
+.contact-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:17px}
+.contact-form :is(input,select,textarea){appearance:none;box-sizing:border-box;width:100%;border:1px solid #55415d;border-radius:3px;background:#110d15;color:#f6eef8;font:inherit;font-size:1rem;padding:13px 12px;min-height:47px;transition:border-color .15s,box-shadow .15s;color-scheme:dark}
+.contact-form select{appearance:auto;padding-right:12px}
+.contact-form textarea{resize:vertical;min-height:136px;line-height:1.5}
+.contact-form :is(input,textarea)::placeholder{color:#8f7e96}
+.contact-form :is(input,select,textarea):focus-visible{outline:none;border-color:#d494fa;box-shadow:0 0 0 3px #a34dce35}
+.contact-commission{border-left:2px solid #a047d5;padding:16px 0 0 17px;display:grid;gap:15px}
+.contact-hint{font-size:.79rem;color:#ad9ab4;line-height:1.6;margin:0}
+.contact-send{width:100%;display:flex;align-items:center;justify-content:space-between;gap:15px;cursor:pointer;background:#ec79c0;border:1px solid #ff9bd9;border-radius:3px;padding:15px 19px;color:#180d18;font-size:1rem;font-weight:700;box-shadow:0 0 22px #ff14932a;transition:background .15s,box-shadow .15s}
+.contact-send:hover:not(:disabled),.contact-send:focus-visible{background:#ffabe2;box-shadow:0 0 24px #ff14935a}
+.contact-send:disabled{opacity:.5;cursor:not-allowed}
+.contact-feedback{padding:15px;border:1px solid;margin-top:18px;border-radius:3px;line-height:1.45;font-size:.9rem}
+.contact-feedback.success{border-color:#9e7bb5;background:#251630;color:#edcef7}
+.contact-feedback.error{border-color:#b8538c;background:#341327;color:#ffb8dd}
+.contact-honeypot,.contact-sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;clip-path:inset(50%);border:0}
+@media(max-width:850px){.contact-layout{grid-template-columns:1fr;gap:32px}.contact-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.62fr);align-items:start;column-gap:20px}.contact-intro h1,.contact-lead,.contact-art-caption{grid-column:1}.contact-art{grid-column:2;grid-row:1/5}.contact-art img{max-height:250px;aspect-ratio:auto}.contact-art figcaption{font-size:.68rem}.contact-panel{padding:28px}.contact-art-caption{margin-top:0}}
+@media(max-width:540px){.contact-intro{display:block}.contact-art{display:none}.contact-lead{margin-bottom:18px}.contact-art-caption{margin-top:0}.contact-fields{grid-template-columns:1fr;gap:18px}.contact-panel{padding:20px}.contact-form fieldset{gap:18px}.contact-commission{padding-left:12px}.neon-navigation>a:last-child:nth-child(odd){grid-column:1/-1;justify-self:center}}
+@media(prefers-reduced-motion:reduce){.contact-form :is(input,select,textarea,button){transition:none}}

@@ -1,0 +1,130 @@
+/* Commissions — large reference Polaroids */
+
+.pet-page .pet-stage .pet-glass,
+.pet-page .marlee .pet-stage .pet-glass {
+  inset: 5% 4% 7% 30%;
+}
+
+.pet-page .pet-stage .pet-photo {
+  position: absolute;
+  z-index: 2;
+  left: 1%;
+  bottom: 4%;
+  top: auto;
+  right: auto;
+
+  width: clamp(140px, 33%, 216px);
+
+  padding: 8px 8px 18px;
+  border: 1px solid #efebe5;
+  border-radius: 0;
+  background: #fffdf7;
+  color: #43303e;
+  box-shadow: 3px 5px 13px #000b,
+              0 0 12px #ff73c32b;
+  transform: rotate(-8deg);
+  font: italic 12px/1.15 Georgia, serif;
+  font-weight: 400;
+  text-align: center;
+  white-space: normal;
+}
+
+.pet-page .marlee .pet-stage .pet-photo {
+  width: clamp(150px, 35%, 224px);
+  transform: rotate(7deg);
+}
+
+.pet-page .pet-stage .pet-photo img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0 0 8px;
+  background: #e9e2dd;
+}
+
+.pet-page .pet-stage .pet-photo:hover,
+.pet-page .pet-stage .pet-photo:focus-visible {
+  transform: rotate(0) scale(1.07);
+  z-index: 3;
+  outline: 2px solid #ff90ce;
+  outline-offset: 3px;
+}
+
+/* Older commission layout compatibility */
+
+.commissions-page .commission-comparison {
+  display: block;
+  position: relative;
+  padding-left: 27%;
+}
+
+.commissions-page .commission-comparison
+.commission-finished {
+  width: 100%;
+}
+
+.commissions-page .commission-comparison
+.commission-original {
+  position: absolute;
+  width: clamp(140px, 24%, 216px);
+  z-index: 2;
+  left: 1%;
+  bottom: 4%;
+  transform: rotate(-7deg);
+  background: #fffdf7;
+  box-shadow: 3px 5px 13px #000b;
+  padding: 8px 8px 18px;
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 6px;
+}
+
+.commissions-page .commission-comparison
+.commission-original figcaption {
+  font: italic 12px/1.15 Georgia, serif;
+  text-align: center;
+  color: #43303e;
+  text-transform: none;
+  letter-spacing: 0;
+  margin: 0;
+}
+
+.commissions-page .commission-comparison
+.commission-original a {
+  padding: 0;
+  height: auto;
+  border: 0;
+  background: #e9e2dd;
+}
+
+.commissions-page .commission-comparison
+.commission-original img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Mobile */
+
+@media (max-width: 560px) {
+  .pet-page .pet-stage .pet-glass,
+  .pet-page .marlee .pet-stage .pet-glass {
+    inset: 4% 4% 9% 30%;
+  }
+
+  .pet-page .pet-stage .pet-photo,
+  .pet-page .marlee .pet-stage .pet-photo {
+    width: clamp(110px, 32%, 150px);
+    padding: 6px 6px 14px;
+    font-size: 10px;
+    bottom: 4%;
+    left: 1%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pet-page .pet-stage .pet-photo {
+    transition: none;
+  }
+}
